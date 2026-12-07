@@ -60,3 +60,10 @@ O exemplo cresce a cada aula no [repositório do modelo](https://github.com/Prof
 ---
 
 **Felipe Dalzoto** | Dr. Felipe Dalzoto
+
+
+## Declaração do Uso de IA
+
+O uso de ia foi utilizado para auxiliar na montagem do projeto
+
+
