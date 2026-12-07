@@ -64,6 +64,6 @@ O exemplo cresce a cada aula no [repositório do modelo](https://github.com/Prof
 
 ## Declaração do Uso de IA
 
-O uso de ia foi utilizado para auxiliar na montagem do projeto
+O uso de ia foi utilizado para auxiliar na montagem do projeto. A ia me auxiliou na organização das ideias, revisão de erros, esclarecimento dos conceitos e na identificação de inconsistências nos requisitos, nos diagramas e o três protótipos.
 
 
